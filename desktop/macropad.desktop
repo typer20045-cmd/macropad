@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Макропад
+Comment=Настройка кнопок и индикатора микрофона
+# Пути подставляет install.sh.
+Exec="@PYTHON@" "@PREFIX@/macropad_gui.py"
+Icon=input-keyboard
+Terminal=false
+Categories=Utility;
+Keywords=macropad;macro;keyboard;микрофон;
+StartupNotify=true

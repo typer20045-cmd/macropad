@@ -1,0 +1,21 @@
+[Unit]
+Description=Макропад: кнопки и индикатор микрофона
+Documentation=file:@PREFIX@/README.md
+# Демону нужна пользовательская звуковая сессия (PipeWire/PulseAudio).
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+# Пути подставляет install.sh.
+ExecStart="@PYTHON@" "@PREFIX@/macropad_daemon.py"
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=3
+# Демон не требует root: доступ к /dev/ttyACM* даёт udev-правило,
+# а pactl/playerctl работают от имени пользователя.
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=default.target

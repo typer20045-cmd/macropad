@@ -1,0 +1,14 @@
+# Правило udev для самодельного макропада на RP2040.
+#
+# VID 0x2e8a — Raspberry Pi (RP2040, ядро arduino-pico).
+# TAG+="uaccess" выдаёт доступ активному пользователю графической сессии,
+# а MODE/GROUP оставлены как запасной вариант через группу dialout.
+#
+# Установка (нужен sudo, потому что файл лежит в /etc):
+#   sudo install -m 644 udev/99-macropad.rules /etc/udev/rules.d/99-macropad.rules
+#   sudo udevadm control --reload-rules
+#   sudo udevadm trigger --subsystem-match=tty
+#
+# После этого переподключите плату.
+
+SUBSYSTEM=="tty", ATTRS{idVendor}=="2e8a", MODE="0660", GROUP="dialout", TAG+="uaccess"

@@ -1,0 +1,49 @@
+{
+  "led": true,
+  "buttons": {
+    "1": {
+      "name": "Кнопка 1",
+      "action": "none",
+      "param": "",
+      "button": 1
+    },
+    "2": {
+      "name": "Кнопка 2",
+      "action": "none",
+      "param": "",
+      "button": 2
+    },
+    "3": {
+      "name": "Кнопка 3",
+      "action": "none",
+      "param": "",
+      "button": 3
+    },
+    "4": {
+      "name": "Кнопка 4",
+      "action": "none",
+      "param": "",
+      "button": 4
+    },
+    "5": {
+      "name": "Кнопка 5",
+      "action": "none",
+      "param": "",
+      "button": 5
+    },
+    "6": {
+      "name": "Кнопка 6",
+      "action": "none",
+      "param": "",
+      "button": 6
+    }
+  },
+  "ignore": [
+    "easyeffects",
+    "pavucontrol",
+    "pulseaudio volume control",
+    "peak detect",
+    "hushmic",
+    "plasmashell"
+  ]
+}
